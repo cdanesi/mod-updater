@@ -1,0 +1,27 @@
+{
+  "server1": {
+    "mc_version": "1.21.10",
+    "loader": "fabric",
+    "mods": [
+      "fabric-api",
+      "lithium",
+      "placeholder-api",
+      "rei",
+      "spark",
+      "simple-voice-chat"
+    ]
+  },
+  "server2": {
+    "mc_version": "1.19.2",
+    "loader": "fabric",
+    "mods": [
+      "dynmap",
+      "fabric-api",
+      "lithium",
+      "phosphor",
+      "placeholder-api",
+      "spark",
+      "simple-voice-chat"
+    ]
+  }
+}
